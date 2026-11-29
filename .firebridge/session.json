@@ -1,0 +1,11 @@
+{
+  "version": "1.0",
+  "pid": 88450,
+  "transport": "streamable-http",
+  "url": "http://127.0.0.1:54151/mcp",
+  "sessionToken": "8f2cc9168ef4afd45fd83eb8244a6f8c3f19f1ebf199a4ff9070323cbe2de94a",
+  "workspaceFolders": [
+    "/Users/peter.heise/Documents/ChatGPT/Playground/box-timer-android"
+  ],
+  "createdAt": "2026-11-29T22:01:50.924Z"
+}

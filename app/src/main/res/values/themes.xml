@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.BoxTimer" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#101216</item>
+        <item name="android:colorAccent">#FF6B35</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <color name="icon_background">#101216</color>
+</resources>

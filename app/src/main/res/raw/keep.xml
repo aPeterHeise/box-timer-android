@@ -1,0 +1,2 @@
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@raw/bell_*,@raw/cue*,@raw/digital_*,@raw/wood,@raw/tick,@raw/resume,@string/sound_*" />
